@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <script>
+    window.location.href = "https://example.com";
+  </script>
+  <text x="10" y="20">Redirecting...</text>
+</svg>
